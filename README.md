@@ -54,12 +54,19 @@ I'm a Computer Science student from Algeria passionate about software developmen
 
 ---
 
-<!-- ==================== CONTRIBUTIONS ==================== -->
+
+---
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YacineLabs&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+  <a href="https://github.com/pumbas600/github-contributions">
+    <img
+      src="https://github.pumbas.net/api/contributions/YacineLabs?colour=7AA2F7&bgColour=1A1B27&dotColour=C0CAF5&days=365#gh-dark-mode-only"
+      alt="Yacine's GitHub Contribution Activity"
+      width="95%"
+    />
+  </a>
 </p>
 
 ---
