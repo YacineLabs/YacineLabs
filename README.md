@@ -8,12 +8,6 @@ I enjoy turning ideas into practical applications and exploring how technology c
 
 ---
 
-🚀 What I'm Working On
-
-- 🏥 MedRecord — A digital healthcare management platform.
-- 💪 SinoFit — A personal fitness and workout tracking application.
-- 🧠 Exploring Artificial Intelligence and Machine Learning.
-
 💻 Areas of Interest
 
 - Artificial Intelligence & Machine Learning
