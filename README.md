@@ -1,16 +1,49 @@
-## Hi there 👋
+Hey, I'm Yacine 👋
 
-<!--
-**YacineLabs/YacineLabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | Computer Science Student
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about software development, problem-solving, and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into practical applications and exploring how technology can solve real-world problems.
+
+---
+
+🚀 What I'm Working On
+
+- 🏥 MedRecord — A digital healthcare management platform.
+- 💪 SinoFit — A personal fitness and workout tracking application.
+- 🧠 Exploring Artificial Intelligence and Machine Learning.
+
+💻 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Software Engineering
+- Algorithms & Data Structures
+- Mobile & Web Development
+- Game Development
+
+🛠️ Technologies
+
+Languages & Development
+
+- Kotlin
+- Dart / Flutter
+- JavaScript / TypeScript
+- React
+
+Tools
+
+- Git & GitHub
+- Android Studio
+- VS Code
+
+📊 A Little More About Me
+
+- 🎓 Computer Science Student
+- 🌍 Based in Algeria
+- 🔍 Always exploring new technologies
+- 🧩 Learning by building real projects
+
+---
+
+Build. Learn. Experiment. Repeat.
